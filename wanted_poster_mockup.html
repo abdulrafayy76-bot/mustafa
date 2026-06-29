@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wanted Poster Mockup</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f4f4;margin:0;padding:20px}
+.container{max-width:1200px;margin:auto;background:white;padding:20px;display:flex;gap:20px}
+.left img{max-width:100%;height:auto}
+.right{flex:1}
+.banner{background:#b30000;color:white;padding:12px;font-size:32px;font-weight:bold;text-align:center}
+h1{text-align:center;color:#8b0000}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+td,th{border:1px solid #ccc;padding:8px}
+.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+button{padding:10px 16px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="left">
+    <img src="image(1).png" alt="Reference">
+  </div>
+  <div class="right">
+    <div class="banner">WANTED BY THE FBI</div>
+    <h1>MUSTAFA TARIQ</h1>
+    <p style="text-align:center">Mockup recreation of the wanted poster layout.</p>
+
+    <table>
+      <tr><th>Alias</th><td>Mustafa Tariq</td></tr>
+      <tr><th>DOB</th><td>August 15, 1996</td></tr>
+      <tr><th>Sex</th><td>Male</td></tr>
+      <tr><th>Nationality</th><td>Pakistani</td></tr>
+    </table>
+
+    <div class="buttons">
+      <button onclick="alert('Viewing poster...')">View Poster</button>
+      <button onclick="window.print()">Print Poster</button>
+      <button onclick="navigator.clipboard.writeText(location.href).then(()=>alert('Link copied'))">Copy Link</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>
